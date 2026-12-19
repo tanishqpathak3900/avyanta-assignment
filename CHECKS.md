@@ -1,0 +1,48 @@
+# What I checked before calculating stock cover
+
+The four [input files](data/) are unchanged. Run `python3 audit.py` to repeat the source checks. The dates, units and supplier come from the [data notes](data/README.md).
+
+## Checks that changed a decision
+
+| Finding and evidence | Treatment and consequence |
+| --- | --- |
+| **A possible second code for azithromycin.** I020 and I152 have the same supplier, strength, form, pack, ₹72 cost and ₹92.63 MRP. Only capitalisation, spacing and punctuation differ. I152 first sold on 12 Nov. I020 still sold after that. | Treat this as a likely match, pending a barcode check. Pool 309 + 125 sales against 100 packs for 20.74 days of cover. Order zero. No source rows are removed. Keeping them separate would order 21 packs for I152 while I020 shows excess. Both calculations are saved. |
+| **A single hospital invoice dominates three products.** CityCare Hospitals, 3 Nov, INV-11748 has 2,600 packs. The next-largest invoice has 66. Its three lines were 800 of I026, 1,200 of I114 and 600 of I151. The next-largest line anywhere was 28. | Keep the sale in invoiced totals. Exclude just those three lines from the routine rate until the buyer confirms the pattern. Keep all other sales on that date and to that hospital. I026 drops from 167 to 33 packs to order, I114 from 247 to 47. I151 moves from 9.51 to 26.01 days of cover. Add any confirmed future bulk order separately, on its scheduled date. |
+| **Expired insulin.** I069 batch 0524D161 expired 30 Nov 2026. Its 80 packs at ₹610 are worth ₹48,800 at cost. | Flag for physical separation and supplier follow-up. Use 20 + 20 = 40 valid packs, giving 22.93 days. The expired packs contribute nothing to usable stock or excess. |
+| **Negative balance.** I111 has 72 packs in dated batch 0324F219 and a row ADJ-1107 of -150 with no expiry. The ledger says -78. | Keep both entries visible. Use 72 provisionally and hold this order line. Verify the physical count and why the adjustment was posted. If the count is zero the order is 100 instead of 28. Never subtract a negative balance from the order target. |
+| **Six codes have no stock row.** I006, I044, I051, I098, I104 and I152. | Start from the item list. Fill missing stock with zero per the README. The likely I020 match leaves five products out. A matching name from a different supplier does not erase a shortage. |
+| **Three products have no sales.** I071, I077 and I126 together hold 430 packs from S08. | Leave days of cover blank because there is no rate. Report ₹1,26,200 separately from the 18-day calculation. Confirm whether any are new, reserved or required as a minimum holding. |
+| **Batches nearing expiry.** 24 valid batch rows fall in the next 90 days. | Compare cumulative packs due with expected sales through each expiry date, moving the earliest expiry first. I075 has 155 packs due 1 Feb 2027 against 287 × 46 / 90 = 146.69 forecast sales. About 8 packs may remain. Check returns early. This risk overlaps excess and is never added to it. |
+
+## Controls that passed
+
+- 152 distinct item codes and nine suppliers. All product and supplier references resolve. All costs are positive and at or below MRP. No blank required fields except the expiry on the adjustment above.
+- 20,652 invoice lines across 3,449 invoices. No duplicate invoice-item pair, inconsistent invoice header, nonpositive sale or out-of-window date. One invoice may legitimately contain multiple products.
+- There are 77 open dates between 19 Sep and 17 Dec inclusive. The only gaps are 13 Sundays. Use all 90 calendar days, including days when a given product had no sale. Sales measure fulfilled demand. Historical shortages could hide unmet demand.
+- 218 unique product-batch rows, including the adjustment. Aggregate stock and sales separately before combining them. Joining invoice lines to batch rows first would multiply quantities.
+- 42 names occur under two suppliers. They stay separate. Only the single same-supplier match discussed above is provisionally pooled.
+
+## Reconciliation
+
+| Measure | Calculation |
+| --- | --- |
+| Product count | 152 codes less one likely duplicate = 151 products |
+| Sales | 55,085 invoiced less 2,600 exceptional = 52,485 routine packs |
+| Stock | 14,964 net recorded + 150 adjustment set aside - 80 expired = 15,034 usable packs, including 72 to verify |
+| Coverage | 35 at or below 7 days + 51 above 7 through 18 + 62 above 18 + 3 without sales = 151 |
+| Capital to review | ₹6,82,127.65 above 18 days + ₹1,26,200 with no sales = ₹8,08,327.65. The value measures inventory held at cost. Actual cash recovered depends on sales or returns. |
+| Kestrel | 19 source codes, 18 planned lines, 8 positive quantities. 233 packs worth ₹15,234.36 plus 28 on hold worth ₹1,624 = 261 packs worth ₹16,858.36. |
+
+## What could change the recommendation?
+
+Each row changes just one assumption. Amounts exclude stock with no sales. The [comparison file](results/scenarios.csv) is generated by the same code as the main calculation.
+
+| Assumption | Within 7 | Over 18 | Excess at cost | Kestrel packs | Draft cost |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Calendar days, pooled codes, routine demand | 35 | 62 | ₹6,82,127.65 | 261 | ₹16,858.36 |
+| Keep I020 and I152 separate | 36 | 62 | ₹6,83,927.65 | 282 | ₹18,370.36 |
+| Include the full hospital invoice in the rate | 36 | 61 | ₹6,79,417.25 | 595 | ₹34,522.36 |
+| Count finds zero I111 packs | 36 | 62 | ₹6,82,127.65 | 333 | ₹21,034.36 |
+| Interpret all targets as open days | 44 | 55 | ₹5,85,991.91 | 354 | ₹22,983.42 |
+
+The biggest question for Kestrel is the hospital sale. Including it in the average adds 334 packs worth ₹17,664. A confirmed order of a known size should be planned directly instead of spreading it across 90 days.

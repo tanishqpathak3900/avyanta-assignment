@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.pem
+*.key
+*.ppk
+*.p12
+.ssh/
+.aws/
+id_ed25519*
+id_rsa*
+.DS_Store

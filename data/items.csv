@@ -1,0 +1,153 @@
+item_code,item_name,supplier_code,purchase_rate,mrp
+I001,Aceclofenac + Paracetamol 100/325mg Tab 10s,S01,35.84,47.79
+I002,Aceclofenac + Paracetamol 100/325mg Tab 10s,S06,140.59,213.91
+I003,Alprazolam 0.25mg Tab 10s,S05,34.84,48.81
+I004,Alprazolam 0.5mg Tab 10s,S01,67.39,94.27
+I005,Alprazolam 0.5mg Tab 10s,S04,65.73,98.10
+I006,Ambroxol + Guaifenesin 100ml Syrup 1s,S05,100.38,148.44
+I007,Amlodipine 10mg Tab 15s,S01,32.95,48.60
+I008,Amlodipine 5mg Tab 15s,S06,62.89,82.81
+I009,Amlodipine 5mg Tab 15s,S07,35.45,51.38
+I010,Amoxicillin + Clavulanate 625mg Tab 10s,S04,54.47,73.02
+I011,Amoxicillin + Clavulanate 625mg Tab 10s,S07,65.25,98.96
+I012,Apixaban 5mg Tab 10s,S04,124.01,196.93
+I013,Apixaban 5mg Tab 10s,S08,35.73,54.32
+I014,Aspirin 75mg Tab 14s,S02,227.78,313.06
+I015,Atorvastatin 10mg Tab 15s,S09,63.60,98.20
+I016,Atorvastatin 20mg Tab 15s,S02,76.24,120.94
+I017,Atorvastatin 40mg Tab 15s,S02,61.52,80.61
+I018,Atorvastatin 40mg Tab 15s,S08,72.76,105.68
+I019,Azithromycin 250mg Tab 3s,S08,74.40,118.86
+I020,Azithromycin 500mg Tab 3s,S03,72.00,92.63
+I021,Bisoprolol 5mg Tab 10s,S04,92.97,132.58
+I022,Bisoprolol 5mg Tab 10s,S06,81.22,111.73
+I023,Budesonide + Formoterol 200/6mcg Inhaler 120md,S01,345.06,499.36
+I024,Calcium + Vitamin D3 500mg Tab 15s,S01,42.71,56.19
+I025,Calcium + Vitamin D3 500mg Tab 15s,S08,90.40,121.33
+I026,Cefixime 200mg Tab 10s,S03,96.00,140.76
+I027,Ceftriaxone 1g Injection 1s,S01,1687.20,2441.71
+I028,Cefuroxime 500mg Tab 10s,S06,58.83,84.76
+I029,Cefuroxime 500mg Tab 10s,S07,63.12,93.69
+I030,Cetirizine 10mg Tab 10s,S02,46.15,69.31
+I031,Cilnidipine 10mg Tab 15s,S02,38.60,59.63
+I032,Ciprofloxacin 500mg Tab 10s,S06,176.44,260.07
+I033,Clonazepam 0.5mg Tab 10s,S02,177.08,281.68
+I034,Clopidogrel 75mg Tab 15s,S04,43.69,56.26
+I035,Clopidogrel 75mg Tab 15s,S09,15.30,19.93
+I036,Clotrimazole 1% 15g Cream 1s,S08,45.16,68.01
+I037,Dapagliflozin 10mg Tab 14s,S05,28.27,42.19
+I038,Dapagliflozin 10mg Tab 14s,S06,51.61,80.66
+I039,Dextromethorphan 100ml Syrup 1s,S01,202.41,276.96
+I040,Diclofenac 50mg Tab 10s,S04,35.74,52.19
+I041,Domperidone 10mg Tab 10s,S06,22.11,29.84
+I042,Domperidone 10mg Tab 10s,S07,62.13,88.77
+I043,Doxycycline 100mg Cap 10s,S03,51.42,80.28
+I044,Doxycycline 100mg Cap 10s,S05,25.56,38.61
+I045,Empagliflozin 10mg Tab 10s,S05,64.35,98.74
+I046,Empagliflozin 25mg Tab 10s,S07,50.00,74.51
+I047,Enoxaparin 40mg Injection 1s,S04,357.27,535.36
+I048,Enoxaparin 40mg Injection 1s,S06,311.54,460.00
+I049,Escitalopram 10mg Tab 10s,S04,229.82,346.84
+I050,Esomeprazole 40mg Tab 10s,S01,72.00,107.32
+I051,Esomeprazole 40mg Tab 10s,S04,64.47,100.21
+I052,Famotidine 20mg Tab 14s,S04,41.10,55.23
+I053,Famotidine 20mg Tab 14s,S06,29.64,40.54
+I054,Febuxostat 40mg Tab 10s,S01,57.91,88.43
+I055,Febuxostat 40mg Tab 10s,S03,27.02,38.10
+I056,Ferrous Ascorbate + Folic Acid 100mg Tab 10s,S06,39.28,58.48
+I057,Fexofenadine 120mg Tab 10s,S02,353.65,463.41
+I058,Fexofenadine 120mg Tab 10s,S06,101.25,131.13
+I059,Fexofenadine 180mg Tab 10s,S06,30.35,43.01
+I060,Fluconazole 150mg Tab 1s,S06,158.67,250.13
+I061,Furosemide 40mg Tab 15s,S05,137.88,181.78
+I062,Gabapentin 300mg Cap 10s,S01,14.00,19.44
+I063,Gabapentin 300mg Cap 10s,S04,51.36,74.64
+I064,Glimepiride 1mg Tab 15s,S07,108.63,163.59
+I065,Glimepiride 2mg Tab 15s,S09,31.48,44.39
+I066,Human Insulin 30/70 40IU/ml 10ml Vial 1s,S02,460.09,655.73
+I067,Hydroxychloroquine 200mg Tab 15s,S04,78.24,117.25
+I068,Ibuprofen 400mg Tab 15s,S01,26.39,34.33
+I069,Insulin Glargine 100IU/ml 3ml Pen 1s,S05,610.00,903.85
+I070,Itraconazole 100mg Cap 10s,S05,99.96,132.82
+I071,Itraconazole 200mg Cap 10s,S08,310.00,454.43
+I072,Lactulose 200ml Syrup 1s,S06,56.70,85.80
+I073,Levetiracetam 500mg Tab 10s,S01,172.65,261.40
+I074,Levocetirizine 5mg Tab 10s,S05,50.40,72.63
+I075,Levofloxacin 500mg Tab 10s,S08,20.75,29.66
+I076,Levofloxacin 500mg Tab 10s,S09,38.65,51.50
+I077,Linezolid 600mg Tab 4s,S08,180.00,270.31
+I078,Losartan 50mg Tab 15s,S06,62.26,80.47
+I079,Losartan 50mg Tab 15s,S08,23.18,35.76
+I080,Metformin + Glimepiride 500/1mg Tab 15s,S01,70.70,96.98
+I081,Metformin + Glimepiride 500/1mg Tab 15s,S05,81.79,122.08
+I082,Metformin + Glimepiride 500/2mg Tab 15s,S03,54.33,82.09
+I083,Metformin + Glimepiride 500/2mg Tab 15s,S08,28.89,37.93
+I084,Metformin 1000mg Tab 15s,S03,36.24,47.70
+I085,Metformin 500mg Tab 15s,S02,57.34,86.16
+I086,Methylcobalamin 1500mcg Tab 10s,S04,74.66,106.62
+I087,Methylcobalamin 1500mcg Tab 10s,S06,67.86,102.96
+I088,Methylprednisolone 4mg Tab 10s,S04,137.23,194.65
+I089,Methylprednisolone 4mg Tab 10s,S07,46.32,67.95
+I090,Methylprednisolone 8mg Tab 10s,S03,141.72,197.11
+I091,Metoprolol 25mg Tab 15s,S05,101.10,141.32
+I092,Metoprolol 50mg Tab 15s,S02,55.17,80.72
+I093,Metoprolol 50mg Tab 15s,S05,173.80,241.02
+I094,Metronidazole 400mg Tab 15s,S03,139.04,207.78
+I095,Metronidazole 400mg Tab 15s,S04,350.54,472.18
+I096,Montelukast + Levocetirizine 10/5mg Tab 10s,S05,40.21,53.71
+I097,Multivitamin Cap 15s,S01,50.24,67.65
+I098,Multivitamin Cap 15s,S04,151.67,199.05
+I099,Mupirocin 2% 5g Ointment 1s,S01,140.77,211.53
+I100,Mupirocin 2% 5g Ointment 1s,S04,93.08,137.19
+I101,Nebivolol 5mg Tab 10s,S06,32.14,47.50
+I102,ORS 21g Sachet 1s,S04,58.37,86.44
+I103,Ofloxacin + Ornidazole 200/500mg Tab 10s,S03,126.55,199.38
+I104,Olmesartan 20mg Tab 10s,S03,78.97,102.42
+I105,Olmesartan 40mg Tab 10s,S03,182.78,270.18
+I106,Omeprazole 20mg Cap 15s,S01,126.43,187.46
+I107,Omeprazole 20mg Cap 15s,S03,61.59,95.29
+I108,Ondansetron 4mg Tab 10s,S08,55.29,87.02
+I109,Pantoprazole + Domperidone 40/30mg Cap 15s,S04,66.02,100.06
+I110,Pantoprazole + Domperidone 40/30mg Cap 15s,S09,166.36,256.46
+I111,Pantoprazole 40mg Tab 15s,S03,58.00,75.68
+I112,Paracetamol 500mg Tab 15s,S02,146.75,233.61
+I113,Paracetamol 500mg Tab 15s,S03,86.87,128.65
+I114,Paracetamol 650mg Tab 15s,S03,24.00,36.72
+I115,Paracetamol Paediatric 250mg/5ml 60ml Syrup 1s,S04,152.37,236.07
+I116,Prednisolone 10mg Tab 10s,S02,29.17,39.06
+I117,Prednisolone 10mg Tab 10s,S09,160.64,228.69
+I118,Pregabalin 75mg Cap 10s,S03,33.63,45.30
+I119,Pregabalin 75mg Cap 10s,S08,67.09,96.07
+I120,Rabeprazole 20mg Tab 15s,S07,25.59,32.94
+I121,Rabeprazole 20mg Tab 15s,S08,298.31,441.81
+I122,Rifaximin 550mg Tab 10s,S08,121.53,166.90
+I123,Rosuvastatin 10mg Tab 15s,S04,97.30,152.19
+I124,Rosuvastatin 20mg Tab 15s,S07,33.09,45.87
+I125,Rosuvastatin 20mg Tab 15s,S08,54.28,77.74
+I126,Sacubitril + Valsartan 50mg Tab 14s,S08,520.00,721.00
+I127,Salbutamol 100mcg Inhaler 200md,S01,565.16,766.11
+I128,Salbutamol 100mcg Inhaler 200md,S06,321.24,471.32
+I129,Sertraline 50mg Tab 10s,S09,51.76,78.28
+I130,Sitagliptin 100mg Tab 15s,S01,33.60,49.93
+I131,Sitagliptin 100mg Tab 15s,S04,33.21,47.27
+I132,Sitagliptin 50mg Tab 15s,S07,99.92,153.75
+I133,Sitagliptin 50mg Tab 15s,S09,44.32,63.34
+I134,Sodium Valproate 500mg Tab 10s,S01,100.38,129.00
+I135,Spironolactone 25mg Tab 15s,S08,103.35,135.71
+I136,Sucralfate 200ml Syrup 1s,S07,138.99,195.17
+I137,Tamsulosin 0.4mg Cap 10s,S05,98.36,151.19
+I138,Telmisartan + Amlodipine 40/5mg Tab 15s,S02,33.55,50.26
+I139,Telmisartan + Amlodipine 40/5mg Tab 15s,S05,109.41,148.25
+I140,Telmisartan 40mg Tab 15s,S01,92.67,129.81
+I141,Telmisartan 40mg Tab 15s,S03,80.93,111.28
+I142,Telmisartan 80mg Tab 15s,S05,27.94,36.11
+I143,Terbinafine 250mg Tab 7s,S02,27.69,42.30
+I144,Thyroxine 100mcg Tab 100s,S09,103.76,157.43
+I145,Thyroxine 25mcg Tab 100s,S03,180.09,276.28
+I146,Thyroxine 50mcg Tab 100s,S04,67.80,95.74
+I147,Ticagrelor 90mg Tab 14s,S02,21.63,29.80
+I148,Ursodeoxycholic Acid 300mg Tab 10s,S07,41.59,55.35
+I149,Vildagliptin 50mg Tab 15s,S01,23.02,34.97
+I150,Vildagliptin 50mg Tab 15s,S06,260.94,340.75
+I151,Vitamin D3 60000 IU Cap 4s,S06,88.00,132.83
+I152,AZITHROMYCIN 500 MG TAB 3'S,S03,72.00,92.63
