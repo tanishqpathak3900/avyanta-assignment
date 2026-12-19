@@ -1,0 +1,4 @@
+item_code,item_name,supplier_code,usable,purchase_rate,idle_inr
+I071,Itraconazole 200mg Cap 10s,S08,140,310.00,43400.00
+I077,Linezolid 600mg Tab 4s,S08,200,180.00,36000.00
+I126,Sacubitril + Valsartan 50mg Tab 14s,S08,90,520.00,46800.00
