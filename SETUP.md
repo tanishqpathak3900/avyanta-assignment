@@ -24,6 +24,6 @@ Arch Linux without modifying Windows partitions.
 - Python: 3.14.10
 - SSH: OpenSSH 10.6p2
 
-## Limitation
-Native Linux installation has not been completed.
-Recruiter approval of virtualized Omarchy is pending.
+## Assignment setup
+Archit approved running Omarchy in a virtual machine for this assignment.
+I enabled two-factor authentication on GitHub and pushed the first commit from Omarchy over SSH.
