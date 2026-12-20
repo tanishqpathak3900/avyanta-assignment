@@ -27,3 +27,5 @@ Arch Linux without modifying Windows partitions.
 ## Assignment setup
 Archit approved running Omarchy in a virtual machine for this assignment.
 I enabled two-factor authentication on GitHub and pushed the first commit from Omarchy over SSH.
+
+I completed the required 30-minute session practising the Omarchy keyboard shortcuts.
