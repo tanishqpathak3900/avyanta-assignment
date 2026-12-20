@@ -22,3 +22,23 @@ On later visits, use `cd ~/avyanta-assignment` and `git pull --ff-only` before r
 Keep the instance available for the live review, monitor the Free plan balance and terminate it with Archit afterwards. The private key stays on the laptop.
 
 [AWS Free Tier eligibility](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-free-tier-usage.html) · [Connecting from Linux](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-linux-inst-ssh.html)
+
+
+## Execution record — 20 December 2026
+
+Tanishq launched a Mumbai EC2 instance (Ubuntu 24.04 LTS, x86-64, t3.micro, 8 GiB gp3), with SSH restricted to his public IPv4 address. He confirmed the AWS Free plan and MFA. He connected from his Omarchy terminal using the EC2 key pair, kept the private key outside this repository, and cloned this public repository over HTTPS.
+
+The terminal reported Ubuntu 24.04.5 LTS, Git 2.43.0 and Python 3.12.3. The data audit, stock script and all seven tests ran successfully on the server. The following results were observed:
+
+```text
+Checked 152 codes, 9 suppliers, 20,652 lines, 3,449 invoices and 218 stock rows.
+90 calendar days / 77 open. No unmatched codes or duplicate keys.
+151 products | 35 within 7 days (5 out) | 62 over 18 days: INR 682,127.65
+3 with no sales: INR 126,200.00 separately.
+S03 draft: 261 packs, INR 16,858.36. Hold I111 for recount.
+Ran 7 tests in 0.252s
+OK
+All results verified
+```
+
+The final verification was `git diff --exit-code -- results/ && echo "All results verified"`. No differences were reported in the tracked output files. This is evidence of the cloud execution; the server's addressing and key material are intentionally not included here. The instance should remain available for Archit's live review and be terminated together afterward.
